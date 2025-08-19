@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Digital Student</title>
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.svg" id="logo" alt="Logo Digital Student">
+        <h1>HTML et CSS</h1>
+        <nav>
+            <a href="#Introduction">Intro</a>
+            <a href="#Pourquoi">Pourquoi</a>
+            <a href="#Balises">Balises</a>
+            <a href="#Tips">Tips</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section id="Introduction">
+            <h2>Introduction</h2>
+            <p>
+                Nous vous souhaitons la bienvenue dans notre guide sur HTML5 et CSS3.
+                Ce guide vous expliquera ce qu'est HTML et CSS, leurs utilités, ainsi
+                que les fondements de leurs utilisations. Par exemple, des balises
+                fondamentales ainsi que des astuces / meilleures pratiques à
+                appliquer.
+            </p>
+        </section>
+        <section id="Pourquoi">
+            <h2>Pourquoi apprendre HTML/CSS ?</h2>
+            <h3>Facilité d'apprentissage</h3>
+            <p>
+                HTML et CSS sont relativement simples à comprendre et à utiliser. Ils permettent d'obtenir des résultats
+                visuels rapidement, ce qui est souvent gratifiant pour les débutants. Cela aide à construire la
+                confiance nécessaire pour explorer des concepts de programmation plus complexes par la suite.
+            </p>
+            <h3>Une applicabilité universelle</h3>
+            <p>
+                Que vous envisagiez de devenir développeur front-end, back-end, ou full-stack, la connaissance de HTML
+                et CSS est indispensable. Ces langages sont les briques fondamentales de tout le web, et leur maîtrise
+                est une compétence recherchée dans le domaine du développement web.
+            </p>
+            <h3>Une porte d'entrée vers des technologies plus avancées</h3>
+            <p>
+                Après avoir maîtrisé HTML et CSS, les développeurs sont mieux équipés pour apprendre le JavaScript, les
+                bibliothèques et frameworks front-end (comme React ou Vue.js), ainsi que les concepts de développement
+                back-end. Cela ouvre la porte à des projets web plus dynamiques et interactifs, comme les applications
+                web progressives (PWA) ou les sites web à page unique (SPA).
+            </p>
+            <p>
+                Commencer par HTML et CSS n'est donc pas seulement une tradition dans l'apprentissage du développement
+                web ; c'est une approche pragmatique qui établit une base solide pour tout développeur. Cette fondation
+                permet de naviguer avec confiance dans l'écosystème web en constante évolution tout en restant ancré
+                dans les principes fondamentaux de la création web.
+            </p>
+        </section>
+        <section id="Balises">
+            <div id="balise_titre">
+                <h2>Les balises de base</h2>
+                <h3>
+                    Il faut savoir qu'en HTML nous utilisons des balises de "base". Les
+                    plus importantes sont les balises:
+                </h3>
+            </div>
+
+            <article id="balise_h1">
+                <h3>La balise h1 :</h3>
+                <p>
+                    La balise h sert à réaliser les titres et sous titres des pages.
+                    Dans notre cas la balise 11 sert à créer le titre de la page.
+                    Attention il ne doit y avoir que 1 <strong>seul</strong> h1 par
+                    page. Si l'on souhaite avoir plusieurs titre il faut donc utiliser
+                    les balises h2,h3,h4 ... Qui elles sont des sous titres.
+                </p>
+                <pre><code>&lt;h1&gt;Le titre&lt;/h1&gt;</code></pre>
+                <p>Nous permet d'afficher:</p>
+                <img src="images/Exemple_h1.png" alt="Exemple de titre h1">
+            </article>
+            <article id="balise_p">
+                <h3>La balise p :</h3>
+                <p>
+                    La balise p sert à réaliser des paragraphes. Il suffit d'entrer la
+                    balise et mettre son texte à l'iterieur.
+                </p>
+                <pre><code>&lt;p&gt;Voici mon super texte&lt;/p&gt;</code></pre>
+                <p>Nous permet d'afficher:</p>
+                <p>Voici mon super texte</p>
+            </article>
+            <article id="balises_ulli">
+                <h3>Les balises ul et li :</h3>
+                <p>
+                    La balise ul sert à réaliser une liste non ordonnées. Aussi appellées liste à puce. On utilise
+                    la balise ul suivie de balise li.
+                    La balise li elle sert à représenter les éléments d'une balise ul. Elle est donc utilisées à
+                    l'intérieur d'une balise ul.
+                </p>
+                <pre><code>&lt;ul&gt;</code></pre>
+                <pre><code>&lt;li&gt; Choix 1 &lt;/li&gt;</code></pre>
+                <pre><code>&lt;li&gt; Choix 2 &lt;/li&gt;</code></pre>
+                <pre><code>&lt;li&gt; Choix 3 &lt;/li&gt;</code></pre>
+                <pre><code>&lt;/ul&gt;</code></pre>
+                <p>Nous permet d'afficher:</p>
+                <ul id="test">
+                    <li>Choix 1</li>
+                    <li>Choix 2</li>
+                    <li>Choix 3</li>
+                </ul>
+            </article>
+            <article id="balise_img">
+                <h3>La balise img :</h3>
+                <p>
+                    La balise p sert à implémenter des images sur notre page. On utilise alors la balise img avec
+                    différentes options appellées des tags. La balise img utilise obligatoirement le tag src qui
+                    permet de lui donner la source de l'image en lui donnant un chemin ou un lien. Cependant, on
+                    peut lui rajouter un tag alt qui permet de donner une courte description de l'image afin de
+                    facilement la différencier dans le code. On peut également lui rajouter les tags height et width
+                    qui permettent de gérer la taille et la hauteur.
+                </p>
+                <pre><code>&lt;img src="images/image_nuages.jpg" tag="Image ciel nuageux"/&gt;</code></pre>
+                <img src="images/image_nuage.jpg" alt="Image ciel nuageux">
+            </article>
+            <article id="balise_a">
+                <h3>La balise a :</h3>
+                <p>
+                    La balise a sert à réaliser des ancres. Une ancre est un lien hypertexte. C'est à dire qu'il
+                    permet de renvoyer quelque part. Par exemple une autre page.
+                </p>
+                <pre><code>&lt;a&gt;Blog&lt;/a&gt;</code></pre>
+                <p>Nous permet d'afficher:</p>
+                <a href="">Blog</a>
+            </article>
+        </section>
+        <section id="Tips">
+            <h2>Tips & Bonne pratiques</h2>
+            <h3>Utiliser des id et des classes</h3>
+            <p>Je vous conseil d'utiliser des id et des classes dans votre html afin de simplifier la partie css.</p>
+            <p>Pour ajouter une classe ou un id il suffit de rajouter le tag id="nomID" et pour la classe
+                class="nomClass".
+            </p>
+            <p>Ces class et ces id vous seront très utile pour la lisibilité de votre css ainsi que pour cibler des
+                balises précisement et de manière claire.Par exemple la 2 eme balise p de la section tips.</p>
+            <h3>Utiliser les balises sémantiques</h3>
+            <p>En HTML il existe aussi des balises sémantiques. Ces balises sont utiles pour la lecture du code mais
+                aussi pour le référencement de votre site.</p>
+            <p>Parmis elles on retrouve les balises:
+            <ul>
+                <li>article</li>
+                <li>figure</li>
+                <li>footer</li>
+                <li>header</li>
+                <li>main</li>
+                <li>nav</li>
+                <li>section</li>
+                <li>aside</li>
+            </ul>
+        </section>
+        <section id="Contact">
+            <h2>Contact</h2>
+            <form>
+                <fieldset>
+                    <legend>Vous avez une question ?</legend>
+                    <div class="formBox">
+                        <label for="name">Entrez votre prénom:</label>
+                        <input type="text" name="name" id="name" class="box" placeholder="Quel est votre prénom ?"
+                            required>
+                    </div>
+                    <div class="formBox">
+                        <label for="email">Entrez votre email: </label>
+                        <input type="email" name="email" id="email" class="box" placeholder="Quel est votre email ?"
+                            required>
+                    </div>
+                    <label for="comment">Entrez votre message:</label>
+                    <div>
+                        <textarea name="comment" id="comment" cols="60" rows="10"
+                            placeholder="Quel est votre commentaire ?"></textarea>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="news" name="news" checked>
+                        <label for="news">Newslater</label>
+                    </div>
+                    <div id="boutons">
+                        <input type="submit" class="button" value="Envoyer">
+                        <input type="reset" class="button" value="Effacer">
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Bierman Noa</p>
+    </footer>
+</body>
+
+</html>

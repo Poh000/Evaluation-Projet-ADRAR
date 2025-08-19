@@ -1,0 +1,333 @@
+/* Il y a quelques justifications dans le README.txt */
+
+/* Création des variables couleurs */
+:root {
+    --bgColor: #f0f0f0;
+    --textColor: #333333;
+    --button: #3b82f6;
+    --bgButtonForm: #e0e0e0;
+    --others: #facc15;
+}
+
+/*Importation polices */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* Application police ,taille et couleur texte, couleurs de fond */
+body {
+    font-family: "Open_Sans", sans-serif;
+    background-color: var(--bgColor);
+    color: var(--textColor);
+    font-size: 1.1em;
+}
+
+/* Applications des polices et des tailles */
+h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 4em;
+    font-weight: 1000;
+    text-align: center;
+}
+
+h2,
+h3,
+h4 {
+    font-family: "Nunito_Sans", sans-serif;
+}
+
+/* Application taille et centrer au milieu */
+h2 {
+    font-size: 2.5em;
+    font-weight: 900;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+/*Application couleurs pour les boutons */
+.button {
+    color: var(--textColor);
+    background-color: var(--bgButtonForm);
+}
+
+/* ----------------------------------------------------------------------------- Header -------------------------------------------------------------- */
+
+/* Application flex sur le header pour avoir le logo et le titre en column */
+header {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Largeur du logo */
+#logo {
+    width: 80%;
+    align-self: center;
+}  
+
+/* Navbar en ligne avec les ancre espacées */
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+/* Forme des boutons pour les ancres */
+nav a {
+    border: 2px solid var(--textColor);
+    padding: 10px;
+    border-radius: 1em;
+    text-decoration: none;
+    background-color: var(--button);
+    color: var(--bgColor);
+}
+
+/* Changement de couleur et agrandissement du bouton en hover */
+nav a:hover {
+    transform: scale(1.2);
+    background-color: #facc15;
+    color: var(--textColor);
+    transition-duration: 1s;
+}
+
+/* Espacement entre les sections */
+section {
+    margin: 50px;
+}
+
+/* ----------------------------------------------------------------------------- Balises -------------------------------------------------------------- */
+
+/* Création de la grid et alignements */
+#Balises {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.3fr 0.5fr 1fr 0.5fr;
+    padding: 10px;
+    gap: 70px;
+    justify-items: center;
+}
+
+/* Alignement des articles à l'intérieur de la grid */
+article {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+    flex-wrap: wrap;
+    text-align: center;
+    width: 100%;
+    box-shadow: 5px 10px 10px var(--textColor);
+}
+
+/* Positionnement des articles dans les grid et création des border*/
+#balise_titre {
+    grid-column: 1 / span 2;
+    grid-row: 1;
+}
+
+#balise_h1 {
+    grid-column: 1;
+    grid-row: 2;
+    border: 5px solid var(--textColor);
+    border-radius: 1em;
+}
+
+#balise_p {
+    grid-column: 2;
+    grid-row: 2;
+    border: 5px solid var(--textColor);
+    border-radius: 1em;
+}
+
+#balise_a {
+    border: 5px solid var(--textColor);
+    grid-column: 1 / span 2;
+    grid-row: 4;
+    border-radius: 1em;
+    width: 60%;
+    margin-top: 0px;
+    align-self: center;
+}
+
+#balise_img {
+    grid-column: 2;
+    grid-row: 3;
+    border: 5px solid var(--textColor);
+    border-radius: 1em;
+}
+
+#balises_ulli {
+    grid-column: 1;
+    grid-row: 3;
+    border: 5px solid var(--textColor);
+    border-radius: 1em;
+    text-align: center;
+}
+
+/* Mise en avant des affichages */
+#balise_p p:last-of-type {
+    font-weight: 1000;
+    font-size: 1.5em;
+}
+
+#balise_a a:last-of-type {
+    font-weight: 1000;
+    font-size: 1.5em;
+}
+
+#balise_img img {
+    border-radius: 1em;
+}
+
+#test li {
+    font-weight: 1000;
+    font-size: 1.5em;
+}
+
+/* Suppression de l'espacement */
+#balises_ulli pre {
+    padding: 0px;
+}
+
+/* Mise en avant des exemples */
+code {
+    font-weight: 1000;
+    font-size: 2em;
+    text-wrap: wrap;
+}
+
+/* Aggrandissement des articles et changementbackground-color au passage de souris */
+article:hover {
+    transform: scale(1.04);
+    transition-duration: 1s;
+    box-shadow: 0px 0px var(--textColor);
+    background-color: var(--button);
+    color: var(--bgColor);
+}
+
+/* ----------------------------------------------------------------------------- Tips -------------------------------------------------------------- */
+
+#Tips {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ----------------------------------------------------------------------------- Contact -------------------------------------------------------------- */
+
+/* Centrer les formulaire au milieu de l'écran */
+form {
+    display: flex;
+    justify-content: center;
+}
+
+/* Centrer le "Vous avez des questions ?" */
+legend {
+    text-align: center;
+}
+
+/* Positionnement dans le fieldset et largeur */
+fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 30%;
+    background-color: var(--bgButtonForm);
+}
+
+/* Aligner les box de prénom et email verticalement */
+.formBox {
+    align-items: center;
+}
+
+/* Alignements des boutons envoyer et effacer sur la même ligne */
+#boutons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+/* Largeur des boutons et coin arrondis, choix de la couleur du bg normal afin de mettre en valeurs les boutons dans le formulaire*/
+.button {
+    padding: 10px;
+    border-radius: 1em;
+    background-color: var(--others);
+}
+
+/* Aggrandissement bouton et changement background-color au passage de souris */
+.button:hover {
+    transform: scale(1.1);
+    transition-duration: 1s;
+    background-color: var(--button);
+    color: var(--bgColor);
+}
+
+/* Ecriture Noa Bierman en bas de page au milieu */
+footer {
+    text-align: center;
+    font-size: 1em;
+    font-weight: 600;
+}
+
+/* ----------------------------------------------------------------------------- Partie Mobile -------------------------------------------------------------- */
+
+@media screen and (max-width: 1080px) {
+
+    /*Mise en place verticale pour une meilleure accessibilité */
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    nav a {
+        width: 30%;
+        text-align: center;
+    }
+
+    #Balises {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #balise_img img {
+        width: 100%;
+    }
+    #balise_a {
+        width: 100%;
+    }
+
+    code {
+        font-weight: 1000;
+        font-size: 1em;
+        text-wrap: wrap;
+    }
+
+
+    /* Ajustement taille */
+    .box {
+        height: 80%;
+        align-items: center;
+    }
+
+    fieldset {
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+    }
+
+    fieldset div {
+        display: flex;
+        justify-content: center;
+    }
+
+    textarea {
+        width: 90%;
+    }
+
+}
